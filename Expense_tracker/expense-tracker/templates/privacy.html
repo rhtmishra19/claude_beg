@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+    <div class="legal-container">
+
+        <header class="legal-header">
+            <div class="hero-badge">Legal</div>
+            <h1 class="legal-title">Privacy <em>Policy</em></h1>
+            <p class="legal-updated">Last updated: December 2026</p>
+        </header>
+
+        <article class="legal-card">
+
+            <section class="legal-block">
+                <h2 class="legal-heading">1. Data We Collect</h2>
+                <p>
+                    When you create a Spendly account, we collect your name, email
+                    address and a securely hashed version of your password. When
+                    you use the app, we store the expenses you enter, including
+                    amounts, categories, dates and any notes you add.
+                </p>
+            </section>
+
+            <section class="legal-block">
+                <h2 class="legal-heading">2. How We Use Your Data</h2>
+                <p>
+                    Your data is used only to run Spendly for you: to sign you in,
+                    show your expense history, and calculate summaries of your
+                    spending. We do not sell your data, use it for advertising, or
+                    share it with anyone for marketing purposes.
+                </p>
+            </section>
+
+            <section class="legal-block">
+                <h2 class="legal-heading">3. Data Storage</h2>
+                <p>
+                    Your account and expense data are stored in our database and
+                    kept for as long as your account is active. Passwords are never
+                    stored in plain text. You can edit or delete your expenses at
+                    any time, and if you delete your account, your associated data
+                    will be removed.
+                </p>
+            </section>
+
+            <section class="legal-block">
+                <h2 class="legal-heading">4. Third Party Services</h2>
+                <p>
+                    Spendly loads web fonts from Google Fonts, which may receive
+                    basic technical information such as your IP address when the
+                    page loads. We do not use third-party analytics or advertising
+                    trackers, and we do not share your expense data with third
+                    parties.
+                </p>
+            </section>
+
+            <section class="legal-block">
+                <h2 class="legal-heading">5. Contact Us</h2>
+                <p>
+                    If you have questions about this Privacy Policy or how your
+                    data is handled, please contact us at
+                    <a class="legal-link" href="mailto:support@spendly.example">support@spendly.example</a>.
+                </p>
+            </section>
+
+        </article>
+
+        <p class="legal-back">
+            <a href="{{ url_for('landing') }}">← Back to home</a>
+        </p>
+
+    </div>
+</section>
+
+{% endblock %}

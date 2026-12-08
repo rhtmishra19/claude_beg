@@ -571,6 +571,13 @@ a { color: inherit; text-decoration: none; }
     line-height: 1.75;
 }
 
+.legal-link {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.legal-link:hover { text-decoration: underline; }
+
 .legal-back {
     text-align: center;
     margin-top: 2rem;
